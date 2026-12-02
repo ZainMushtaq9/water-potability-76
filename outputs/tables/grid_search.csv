@@ -1,0 +1,3 @@
+model,best_n_estimators,best_cv_accuracy
+GradientBoosting,700,0.7594
+Bagging,100,0.7749

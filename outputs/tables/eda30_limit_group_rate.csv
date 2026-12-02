@@ -1,0 +1,19 @@
+feature,group,n,potability_rate
+ph,inside limit,232,0.457
+ph,outside limit,3044,0.385
+Hardness,inside limit,0,
+Hardness,outside limit,3276,0.39
+Solids,inside limit,1,1.0
+Solids,outside limit,3275,0.39
+Chloramines,inside limit,89,0.404
+Chloramines,outside limit,3187,0.39
+Sulfate,inside limit,58,0.69
+Sulfate,outside limit,3218,0.385
+Conductivity,inside limit,1314,0.393
+Conductivity,outside limit,1962,0.388
+Organic_carbon,inside limit,0,
+Organic_carbon,outside limit,3276,0.39
+Trihalomethanes,inside limit,2512,0.392
+Trihalomethanes,outside limit,764,0.384
+Turbidity,inside limit,2962,0.392
+Turbidity,outside limit,314,0.373
