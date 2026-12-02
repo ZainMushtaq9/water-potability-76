@@ -1,0 +1,8 @@
+Water potability prediction - run summary
+Models: GradientBoostingClassifier(n_estimators=300) and BaggingClassifier(n_estimators=80), both after SMOTE (random_state=42) and StandardScaler; split random_state=42 (train 2457 / test 819)
+Test accuracy GradientBoosting: 0.7631
+Test accuracy Bagging: 0.7473
+Majority-class baseline accuracy: 0.6227
+GradientBoosting grid-search best n_estimators: 700 (CV 0.7594)
+Bagging grid-search best n_estimators: 100 (CV 0.7749)
+Note: the H2O AutoML step of the baseline could not be run here (no H2O/Java in this environment), so no H2O number is reported.
